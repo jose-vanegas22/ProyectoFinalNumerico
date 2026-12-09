@@ -1,0 +1,33 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Archivos auxiliares de Jupyter
+.ipynb_checkpoints/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Datasets (los notebooks los descargan automáticamente)
+F_MNIST_data/
+FashionMNIST_data/
+data/
+
+# Modelos entrenados (checkpoint.pth de la guía 5, etc.)
+*.pt
+*.pth
+
+# Archivos temporales de Office (aparecen mientras el .pptx o .docx está abierto)
+~$*
+
+# Variables de entorno / credenciales
+.env
+
+# Archivos del sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
